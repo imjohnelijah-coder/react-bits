@@ -44,3 +44,7 @@ AGENTS.md
 *.sw?
 
 .svelte-kit/
+
+# graphify local build files
+graphify-out/cache/
+graphify-out/.graphify_root
